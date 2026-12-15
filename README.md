@@ -11,7 +11,7 @@
 <a href="https://www.linkedin.com/in/rithwik-nalla-ba90bb401/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="YOUR_PORTFOLIO_UR">
+<a href="YOUR_PORTFOLIO_URL">
 <img src="https://img.shields.io/badge/Portfolio-203A43?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://leetcode.com/u/5DokIZ1MYO/">
@@ -56,7 +56,9 @@ An AI-powered developer assistant focused on intelligent code analysis and impro
 **Focus Areas**
 - Automated code analysis
 - Code quality insights
-- Intelligent developer assistance
+- Magic number detection
+- Unused variable detection
+- Duplicate code detection
 
 **Technologies:** Python, AI/ML
 
@@ -75,11 +77,12 @@ An exploratory data analysis project investigating Netflix's content catalogue a
 **Focus Areas**
 - Data cleaning and preprocessing
 - Exploratory Data Analysis
+- Content analysis
 - Data visualization
 
 **Technologies:** Python, Pandas, NumPy, Matplotlib
 
-<a href="YOUR_NETFLIX_REPOSITORY_URL">
+<a href="https://github.com/whiskerwolf/Netflix-Data-Analysis">
 <img src="https://img.shields.io/badge/View_Project-203A43?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -93,9 +96,15 @@ An exploratory data analysis project investigating Netflix's content catalogue a
 
 A project focused on network traffic analysis, packet inspection and exploring anomaly detection techniques.
 
-**Technologies:** Python, Machine Learning
+**Focus Areas**
+- Network packet inspection
+- Network traffic analysis
+- Understanding network protocols
+- Packet-level analysis
 
-<a href="YOUR_PACKET_ANALYZER_REPOSITORY_URL">
+**Technologies:** Python, Computer Networks
+
+<a href="https://github.com/whiskerwolf/AI-Network-Packet-Analyzer">
 <img src="https://img.shields.io/badge/View_Project-203A43?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -107,9 +116,15 @@ A project focused on network traffic analysis, packet inspection and exploring a
 
 A machine learning and NLP-based application designed to classify news content and identify potentially misleading information.
 
+**Focus Areas**
+- Text preprocessing
+- Feature extraction
+- News classification
+- Machine learning prediction
+
 **Technologies:** Python, NLP, Machine Learning
 
-<a href="YOUR_FAKE_NEWS_REPOSITORY_URL">
+<a href="https://github.com/whiskerwolf/ai-fake-news-detector">
 <img src="https://img.shields.io/badge/View_Project-203A43?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -123,9 +138,15 @@ A machine learning and NLP-based application designed to classify news content a
 
 An interactive project exploring CPU scheduling concepts and visualizing operating system scheduling algorithms.
 
+**Focus Areas**
+- CPU scheduling algorithms
+- Process scheduling
+- Waiting time and turnaround time
+- Scheduling visualization
+
 **Technologies:** Programming, Operating Systems
 
-<a href="YOUR_CPU_SCHEDULER_REPOSITORY_URL">
+<a href="https://github.com/whiskerwolf/smart-cpu-scheduler-visualizer">
 <img src="https://img.shields.io/badge/View_Project-203A43?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -133,14 +154,18 @@ An interactive project exploring CPU scheduling concepts and visualizing operati
 
 <td width="50%" valign="top">
 
-<h3>🎬 FilmGala</h3>
+<h3>💻 More Projects</h3>
 
-A website developed to contribute to the Cinemates Club at SRM University AP, supporting its digital presence and activities.
+Explore my other repositories covering software development, backend engineering, data analysis and programming.
 
-**Technologies:** Web Development
+**Areas**
+- Backend development
+- Authentication systems
+- Data analytics
+- Software engineering
 
-<a href="YOUR_FILMGALA_REPOSITORY_OR_DEMO_URL">
-<img src="https://img.shields.io/badge/View_Project-203A43?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/whiskerwolf?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Repositories-203A43?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -156,10 +181,6 @@ A website developed to contribute to the Cinemates Club at SRM University AP, su
 **Smart Mining Safety System**
 
 Collaborated with a team to develop a Smart Mining Safety System during HackMSC 2.0.
-
-### 🎬 FilmGala – Cinemates Club
-
-Developed a website contributing to the Cinemates Club at SRM University AP.
 
 ### 💼 WebTechize – Internship
 
@@ -348,15 +369,15 @@ I'm interested in collaborating on projects involving Data Science, Machine Lear
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/rithwik-nalla-ba90bb401/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="YOUR_LEETCODE_URL">
+<a href="https://leetcode.com/u/5DokIZ1MYO/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:rithwiknalla2006@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
