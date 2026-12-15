@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate GitHub Contribution Snake
 
 on:
   schedule:
@@ -6,15 +6,21 @@ on:
 
   workflow_dispatch:
 
+  push:
+    branches:
+      - main
+
 permissions:
   contents: write
 
 jobs:
   generate:
+    name: Generate and Deploy Snake
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
-      - name: Generate Snake
+      - name: Generate Contribution Snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: whiskerwolf
@@ -22,7 +28,7 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Deploy Snake
+      - name: Deploy to Output Branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
